@@ -16,6 +16,10 @@ Agent 使用 Tavily 搜索，生成了中文回答。运行记录中可以看到
 
 ## 后续学习
 
-需要继续查看 Trace，理解调用次数、耗时和 Token 用量，学习心得将在进一步学习后补充。
+需要继续查看 Trace，理解调用次数、耗时和 Token 用量。
+
+## 学习心得
+
+通过环境准备和研究任务，我初步了解了模型、搜索工具与运行环境之间的关系。Agent 可以围绕问题搜索资料、规划步骤并整理回答，Trace 能帮助查看工具调用和资源消耗。最终报告中的来源仍需要亲自打开核对，跑出结果只是理解整个过程的起点。
 
 课程来源：[AgentSeek 准备篇（上）](https://datawhalechina.github.io/deepagents-in-action/chapters/pre01-agentseek-create/)。

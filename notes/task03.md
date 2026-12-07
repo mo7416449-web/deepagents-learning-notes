@@ -22,6 +22,10 @@
 
 StateBackend 的持久性取决于检查点配置；本次仅测试内存检查点，不代表所有 StateBackend 配置。FilesystemBackend 的文件保存在 `/home/olan/projects/research_deepagent/practice/task3_files`。
 
+## 学习心得
+
+通过文件工具实验，我了解到 Agent 可以把资料写入文件，需要时再读取或搜索。较长的工具结果可以保存到文件中，Agent 根据路径分段查看，从而帮助管理上下文。对比两种 Backend 后，我认识到文件保存的位置和能否在进程重启后读取，取决于具体的存储与检查点配置。
+
 ## 运行
 
 在 WSL 的 `research_deepagent` 项目目录中执行：

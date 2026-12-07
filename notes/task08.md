@@ -8,8 +8,8 @@
 
 本次验证了同一进程内两个线程共享 Store；`InMemoryStore` 在进程结束后不会持久保存。模型在首次回复中称记忆“永久保存”，这一说法不符合本实验的存储配置。模型还扩写了用户未明确要求的偏好，实际应用中应核对记忆内容。第二线程最初的 `glob` 未找到文件，后续 `ls` 和 `read_file` 成功。
 
-## 学习要点
+## 学习心得
 
-Checkpointer 保存线程状态，Store 可以供不同线程共享；重启后能否保留取决于具体 Store。指定 `memory=` 加载文件和使用工具主动读取是不同的操作；本实验使用后者，没有验证自动加载。
+通过跨线程实验，我了解到 Agent 可以借助共享 Store 保存并读取信息。实验中，一个线程保存物流讲解偏好，另一个线程读取了这条偏好。使用的 InMemoryStore 只在当前进程中保留数据，能否在重启后保存取决于具体的存储方式。实验通过工具主动读取文件，没有验证自动加载。
 
 代码：[experiment.py](../examples/task478/experiment.py)（模式 `task8`）。来源：[第 8 章：长期记忆](https://raw.githubusercontent.com/datawhalechina/deepagents-in-action/main/content/ch08-long-term-memory.md)。
