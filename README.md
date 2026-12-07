@@ -9,6 +9,10 @@
 - [Task 1：环境准备与研究任务](notes/task01.md)
 - [Task 2：第一个 Agent 与工具调用](notes/task02.md)
 - [Task 3：虚拟文件系统实验](notes/task03.md)
+- [Task 4：任务规划实验](notes/task04.md)
 - [Task 5：子 Agent 与上下文隔离实验](notes/task05.md)
+- Task 6：尚未有实验记录
+- [Task 7：Skills 实验](notes/task07.md)
+- [Task 8：跨线程记忆实验](notes/task08.md)
 
 以上记录根据实际运行结果整理。学习心得将在进一步阅读和实践后补充。
